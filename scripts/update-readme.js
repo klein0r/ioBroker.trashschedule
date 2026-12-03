@@ -4,12 +4,12 @@ const fs = require('node:fs');
 const path = require('node:path');
 const Mustache = require('mustache');
 
-const templateDir = path.join(__dirname, './templates/');
-const targetDirs = [path.join(__dirname, './docs/de/'), path.join(__dirname, './docs/en/')];
+const templateDir = path.join(__dirname, '../templates/');
+const targetDirs = [path.join(__dirname, '../docs/de/'), path.join(__dirname, '../docs/en/')];
 
-const providerJumomind = require('./lib/provider/api-jumomind');
-const providerAbfallio = require('./lib/provider/api-abfallio');
-const providerAwido = require('./lib/provider/api-awido');
+const providerJumomind = require('../lib/provider/api-jumomind');
+const providerAbfallio = require('../lib/provider/api-abfallio');
+const providerAwido = require('../lib/provider/api-awido');
 
 function generateProviders() {
     const MUSTACHE_TEMPLATE = path.join(templateDir, 'providers.mustache');

@@ -55,7 +55,7 @@
     "widgets/"
   ],
   "scripts": {
-    "update-readme": "node update-readme.js",
+    "update-readme": "node scripts/update-readme.js",
     "test:js": "mocha --config test/mocharc.custom.json \"{!(node_modules|test|src-widgets)/**/*.test.js,*.test.js,test/**/test!(PackageFiles|Startup).js}\" && npm run test:widgets",
     "test:package": "mocha test/package --exit",
     "test:integration": "mocha test/integration --exit",
