@@ -8,7 +8,7 @@
     "test": "node --test \"src/**/*.test.ts\""
   },
   "dependencies": {
-    "@iobroker/types-vis-2": "~2.20.6",
+    "@iobroker/types-vis-2": "~2.20.11",
     "@module-federation/vite": "^1.23.8",
     "@vitejs/plugin-react": "^6.0.3",
     "react": "18.3.1",
