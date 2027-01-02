@@ -56,6 +56,7 @@ iobroker add trashschedule
 -->
 ### **WORK IN PROGRESS**
 
+* (@Apollon77) Revised all texts and the translations
 * (@typhosj) Added a native vis-2 widget, it looks like the vis-1 widget and keeps the settings of existing vis-2 projects
 * (@typhosj) Fixed "actionNeeded" staying true after the pickup day has passed (#292)
 * (@typhosj) Cached webservice data is fetched again after 24 hours instead of at the turn of the month (#509)

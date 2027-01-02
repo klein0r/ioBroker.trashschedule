@@ -10,16 +10,16 @@
     "news": {
       "6.0.0": {
         "en": "Adapter requires node.js >= 22 now\nadmin 7.8.23 and js-controller 6.0.11 (or later) are required\nAdded muellabfuhr-deutschland.de as a new data source\nFixed the source state of the abfall.io source (was empty)",
-        "de": "Adapter benötigt jetzt node.js >= 22\nadmin 7.8.23 und js-controller 6.0.11 (oder höher) sind nötig\nmuellabfuhr-deutschland.de als neue Quelle\nQuellstatus von abfall.io korrigiert (war leer)",
-        "ru": "Теперь для адаптера требуется файл node.js >= 22\nтребуются admin 7.8.23 и js-контроллер 6.0.11 (или более поздняя версия)\nДобавлен muellabfuhr-deutschland.de в качестве нового источника данных\nИсправлено исходное состояние исходного кода abfall.io (было пусто)",
-        "pt": "O adaptador exige node.js >= 2\nrequer admin 7.8.23 e js-controller 6.0.11 (ou posterior)\nNova fonte de dados muellabfuhr-deutschland.de\nCorrigido o estado da fonte abfall.io (estava vazio)",
-        "nl": "Voor de adapter is nu node.js >= 22 nodig\nadmin 7.8.23 en js-controller 6.0.11 (of later) zijn vereist\nMuellabfuhr-deutschland.de toegevoegd als nieuwe gegevensbron\nDe bronstatus van de abfall.io-bron is opgelost (was leeg)",
-        "fr": "Adapter nécessite node.js >= 22\nadmin 7.8.23 et js-controller 6.0.11 (ou version ultérieure) sont requis\nAjout de muellabfuhr-deutschland.de comme source de données\nL'état de la source d'abfall.io a été corrigé (elle était vide)",
-        "it": "Adapter richiede node.js =2 ora\nsono necessari admin 7.8.23 e js-controller 6.0.11 (o successivo)\nAggiunto muellabfuhr-deutschland.de\nRisolto lo stato della fonte abfall.io (era vuoto)",
-        "es": "El adaptador necesita node.js >= 22 ahora\nSe necesitan admin 7.8.23 y js-controller 6.0.11 (o posterior)\nAñadió muellabfuhr-deutschland.de como nueva fuente de datos\nSe corrigió el estado fuente de abfall.io (estaba vacío)",
-        "pl": "Adapter wymaga teraz node.js >= 22\nadmin 7.8.23 i js-controller 6.0.11 (lub nowszy) są wymagane\nDodano muellabfuhr-deutschland.de jako nowe źródło danych\nNaprawiono stan źródłowy źródła abfall.io (był pusty)",
-        "uk": "Адаптер вимагає node.js >= 22 зараз\nадміністратор 7.8.23 та js-контролер 6.0.11 (або новішої версії) потрібні\nДодано muellabfuhr-deutschland.de як нове джерело даних\nВиправлено стан джерела джерела джерела abfall.io (був порожнім)",
-        "zh-cn": "适配器现在需要 node.js >= 22\n需要管理员 7.8.23 和 js-controller 6.0.11（或更高版本）\n添加了 muellabfuhr-deutschland.de 作为新数据源\n修复了 abfall.io 源代码的源状态（为空）"
+        "de": "Adapter benötigt jetzt node.js >= 22\nadmin 7.8.23 und js-controller 6.0.11 (oder neuer) sind erforderlich\nmuellabfuhr-deutschland.de als neue Datenquelle hinzugefügt\nZustand „source“ der Quelle abfall.io korrigiert (war leer)",
+        "ru": "Теперь адаптеру требуется node.js >= 22\nТребуются admin 7.8.23 и js-controller 6.0.11 (или новее)\nДобавлен новый источник данных muellabfuhr-deutschland.de\nИсправлено состояние «source» источника abfall.io (было пустым)",
+        "pt": "O adaptador agora requer node.js >= 22\nSão necessários admin 7.8.23 e js-controller 6.0.11 (ou mais recentes)\nAdicionado muellabfuhr-deutschland.de como nova fonte de dados\nCorrigido o estado \"source\" da fonte abfall.io (estava vazio)",
+        "nl": "De adapter vereist nu node.js >= 22\nadmin 7.8.23 en js-controller 6.0.11 (of nieuwer) zijn vereist\nmuellabfuhr-deutschland.de toegevoegd als nieuwe gegevensbron\nToestand \"source\" van de bron abfall.io gecorrigeerd (was leeg)",
+        "fr": "L'adaptateur nécessite désormais node.js >= 22\nadmin 7.8.23 et js-controller 6.0.11 (ou plus récent) sont requis\nAjout de muellabfuhr-deutschland.de comme nouvelle source de données\nCorrection de l'état « source » de la source abfall.io (il était vide)",
+        "it": "L'adattatore ora richiede node.js >= 22\nSono necessari admin 7.8.23 e js-controller 6.0.11 (o successivi)\nAggiunto muellabfuhr-deutschland.de come nuova fonte di dati\nCorretto lo stato \"source\" della fonte abfall.io (era vuoto)",
+        "es": "El adaptador ahora requiere node.js >= 22\nSe requieren admin 7.8.23 y js-controller 6.0.11 (o posterior)\nAñadido muellabfuhr-deutschland.de como nueva fuente de datos\nCorregido el estado \"source\" de la fuente abfall.io (estaba vacío)",
+        "pl": "Adapter wymaga teraz node.js >= 22\nWymagane są admin 7.8.23 i js-controller 6.0.11 (lub nowsze)\nDodano muellabfuhr-deutschland.de jako nowe źródło danych\nPoprawiono stan „source” źródła abfall.io (był pusty)",
+        "uk": "Тепер адаптеру потрібен node.js >= 22\nПотрібні admin 7.8.23 і js-controller 6.0.11 (або новіші)\nДодано нове джерело даних muellabfuhr-deutschland.de\nВиправлено стан «source» джерела abfall.io (був порожнім)",
+        "zh-cn": "适配器现在需要 node.js >= 22\n需要 admin 7.8.23 和 js-controller 6.0.11（或更高版本）\n新增数据源 muellabfuhr-deutschland.de\n修复了 abfall.io 数据源的“source”状态（之前为空）"
       },
       "5.3.0": {
         "en": "Fixed filtering of Lobbe.app address selections in the admin UI\nAdded Lobbe.app as a new data source\nAdded German labels for the Lobbe address selection",
@@ -103,15 +103,15 @@
     "titleLang": {
       "en": "Trash Schedule",
       "de": "Müllabfuhr-Zeitplan",
-      "ru": "Расписание мусора",
-      "pt": "Agenda de lixo",
-      "nl": "Prullenbak Schema",
-      "fr": "Horaire de la corbeille",
-      "it": "Programma del cestino",
-      "es": "Horario de basura",
-      "pl": "Harmonogram śmieci",
-      "uk": "Розклад сміття",
-      "zh-cn": "垃圾分类"
+      "ru": "График вывоза мусора",
+      "pt": "Calendário de coleta de lixo",
+      "nl": "Afvalkalender",
+      "fr": "Calendrier de collecte des déchets",
+      "it": "Calendario della raccolta rifiuti",
+      "es": "Calendario de recogida de basura",
+      "pl": "Harmonogram wywozu śmieci",
+      "uk": "Графік вивезення сміття",
+      "zh-cn": "垃圾清运日程"
     },
     "desc": {
       "en": "Calculates the days until next trash pickup",
@@ -124,7 +124,7 @@
       "es": "Calcula los días hasta la próxima recolección de basura",
       "pl": "Oblicza dni do następnego odbioru śmieci",
       "uk": "Розраховує дні до наступного вивезення сміття",
-      "zh-cn": "计算距离下一次垃圾回收的天数"
+      "zh-cn": "计算距离下一次垃圾清运的天数"
     },
     "authors": [
       "Matthias Kleine <info@haus-automatisierung.com>"
